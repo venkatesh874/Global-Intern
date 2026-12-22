@@ -1,0 +1,37 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Program {
+  id                          String    @id
+  name                        String
+  org                         String
+  country                     String
+  countryFlag                 String
+  type                        String
+  stipend                     String
+  stipendMonthlyUsd           Float?
+  duration                    String
+  minCgpa                     Float
+  minYear                     Int
+  eligibleYears               String[]
+  eligibleBranches            String[]
+  region                      String
+  funded                      Boolean
+  englishRequired             Boolean   @default(true)
+  researchExperiencePreferred Boolean   @default(false)
+  deadline                    DateTime?
+  rolling                     Boolean   @default(false)
+  deadlineNote                String?
+  description                 String
+  checklist                   String[]
+  officialUrl                 String
+  lat                         Float     @default(0)
+  lng                         Float     @default(0)
+  createdAt                   DateTime  @default(now())
+}

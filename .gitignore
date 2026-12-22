@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+
+# build outputs
+out/
+dist/
+build/
+client/dist/
+server/dist/
+shared/dist/
+*.tgz
+
+# vite & bundler caches
+.vite/
+.eslintcache
+.cache/
+*.tsbuildinfo
+
+# code coverage & logs
+coverage/
+*.lcov
+logs/
+*.log
+npm-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# environment files (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# editors & OS junk
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

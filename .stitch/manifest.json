@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "stitch": {
+    "projectId": "16668586556252071706",
+    "referenceScreen": {
+      "id": "node_3433923829494938727",
+      "route": "/",
+      "title": "GlobalIntern — Directory",
+      "deviceType": "DESKTOP",
+      "extractedAt": "2026-12-22T11:00:49.842Z"
+    },
+    "referenceScreens": [
+      {
+        "id": "node_3433923829494938727",
+        "route": "/",
+        "title": "GlobalIntern — Directory",
+        "deviceType": "DESKTOP",
+        "extractedAt": "2026-12-22T11:00:49.842Z"
+      },
+      {
+        "id": "node_12389413081036858437",
+        "route": "/#eligibility",
+        "title": "GlobalIntern — Smart Match",
+        "deviceType": "DESKTOP",
+        "extractedAt": "2026-12-22T10:00:28.078Z"
+      },
+      {
+        "id": "node_8594811071538671863",
+        "route": "/#shortlist",
+        "title": "GlobalIntern — Shortlist",
+        "deviceType": "DESKTOP",
+        "extractedAt": "2026-12-22T11:00:55.919Z"
+      },
+      {
+        "id": "node_12568257441125497182",
+        "route": "/#guide",
+        "title": "GlobalIntern — Roadmap",
+        "deviceType": "DESKTOP",
+        "extractedAt": "2026-12-22T11:00:53.418Z"
+      }
+    ]
+  }
+}

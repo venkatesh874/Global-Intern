@@ -1,0 +1,19 @@
+{
+  "name": "@globalintern/shared",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "module": "index.ts",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./index.ts",
+      "require": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "dev": "echo \"Shared package: build with npm run build\"",
+    "build": "tsc"
+  }
+}
