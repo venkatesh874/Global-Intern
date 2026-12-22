@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
     Bookmark,
@@ -47,7 +48,7 @@ export default function ProgramDetailDrawer({ program, onClose }: ProgramDetailD
     const daysLeft = program ? getDaysLeft(program.deadline, program.rolling) : null;
     const urgency = getDeadlineUrgency(daysLeft);
 
-    return (
+    const drawerContent = (
         <AnimatePresence>
             {program && (
                 <div className="fixed inset-0 z-[90] flex justify-end" role="dialog" aria-modal="true" aria-label={program.name}>
@@ -217,4 +218,6 @@ export default function ProgramDetailDrawer({ program, onClose }: ProgramDetailD
             )}
         </AnimatePresence>
     );
+
+    return typeof document !== 'undefined' ? createPortal(drawerContent, document.body) : drawerContent;
 }
